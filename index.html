@@ -1,83 +1,112 @@
-<!doctype html>
-<html lang="ko">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ARNOA 앱</title>
-<style>
-  :root { --bg:#F4FAFF; --card:#FFFFFF; --ink:#0B2540; --sub:#5B7A99; --pri:#1E90FF; --line:#CFE3F7; }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg:#08121F; --card:#10223A; --ink:#EAF4FF; --sub:#8FB0D0; --pri:#3DA5FF; --line:#1E3A5C; }
-  }
-  body { margin:0; background:var(--bg); color:var(--ink); font-family:system-ui,-apple-system,"Malgun Gothic",sans-serif; line-height:1.7; }
-  header { background:#1E6FD6; color:#fff; padding:28px 20px; }
-  header h1 { margin:0; font-size:1.5rem; }
-  main { max-width:720px; margin:0 auto; padding:24px 16px 48px; }
-  .app { display:flex; align-items:center; gap:14px; background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 16px; margin-bottom:12px; color:inherit; text-decoration:none; }
-  .app:hover { border-color:var(--pri); }
-  .app img { width:64px; height:64px; border-radius:14px; flex:none; }
-  .app .t { flex:1; }
-  .app h2 { margin:0; font-size:1.1rem; }
-  .app p { margin:2px 0 0; color:var(--sub); font-size:.92rem; }
-  .app .go { color:var(--sub); font-size:1.6rem; }
-  footer { max-width:720px; margin:0 auto; padding:0 16px 32px; color:var(--sub); font-size:.9rem; }
-  a.mail { color:var(--pri); }
-</style>
-</head>
-<body>
-<header>
-  <h1>ARNOA 앱</h1>
-</header>
-<main>
-  <a class="app" href="/paynote/">
-    <img src="/paynote/icon.png" alt="급여노트 아이콘">
-    <div class="t">
-      <h2>급여노트</h2>
-      <p>연봉 실수령액, 퇴직금, 생활 계산, 내 급여 기록</p>
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Home — ARNOA</title><meta name="description" content="기업의 AI 서비스와 생성 모델 사이에 기억·회상·정정·감정 계층을 연결하는 Arii 기억·감정 엔진을 소개합니다."><link rel="stylesheet" href="/assets/corporate.css"><link rel="stylesheet" href="/assets/research.css?v=apps-launched-3"><link rel="alternate" hreflang="ko" href="/"><link rel="alternate" hreflang="en" href="/en/"></head><body><header class="masthead"><div class="bar"><a class="brand" href="/">ARNOA</a><nav class="menu" aria-label="주요 메뉴"><a href="/" aria-current="page">Home</a><a href="/apps/" >Apps</a><a href="/research/" >AI & Research</a><a href="/support/" >Support</a><a href="/privacy/" >Privacy Policy</a></nav><a class="language" href="/en/" lang="en">English</a></div></header>
+<main class="technology-home">
+  <header class="tech-hero wrap">
+    <p class="tech-label">ARNOA</p>
+    <h1>사람과 함께 성장하는 AI.<br><span>감정과 회상을 더하는 기술.</span></h1>
+        <section class="app-showcase" aria-label="ARNOA 앱 소개 슬라이드">
+      <div class="showcase-heading"><span>MADE FOR EVERYDAY LIFE</span><button type="button" class="showcase-toggle" data-slide-toggle aria-pressed="false">일시정지</button></div>
+      <div class="showcase-window"><button type="button" class="showcase-arrow showcase-prev" data-slide-prev aria-label="이전 앱">‹</button><button type="button" class="showcase-arrow showcase-next" data-slide-next aria-label="다음 앱">›</button><div class="showcase-track"><article class="showcase-card showcase-ggujung"><div class="showcase-copy"><img src="/assets/ggujung.png" alt="" width="56" height="56"><p class="showcase-kicker">A GENTLE NUDGE</p><h2>오늘의 사용 습관을<br>돌아보는 시간.</h2><p>사용 흐름을 살피고, 나에게 맞는 목표를 세워보세요.</p><a href="/ggujung/">꾸중 알아보기</a></div><img class="showcase-screen" src="/assets/ggujung-home-v2.png?v=store-v2" alt="꾸중 홈 화면" loading="lazy"></article>
+        <article class="showcase-card showcase-arii"><div class="showcase-copy"><img src="/assets/chat-arii.png" alt="" width="56" height="56"><p class="showcase-kicker">AI COMPANION</p><h2>대화를 기억하고,<br>함께 성장하는 AI.</h2><p>챗 아리에서 Arii의 기억·회상·이모션을 만나보세요.</p><a href="/chat-arii/">챗 아리 알아보기</a></div><img class="showcase-screen" src="/assets/arii-mindspace.png" alt="챗 아리 대화와 기억 화면" loading="lazy"></article>
+        <article class="showcase-card showcase-slapp"><div class="showcase-copy"><img src="/assets/slapp.png" alt="" width="56" height="56"><p class="showcase-kicker">YOUR YOUTUBE, ORGANIZED</p><h2>좋아하는 채널을<br>한곳에 모아.</h2><p>채널을 모으고, 나누고, 새로운 추천을 만나보세요.</p><a href="/slapp/">슬랩 알아보기</a></div><img class="showcase-screen" src="/assets/slapp-channels.jpg" alt="슬랩 채널 탐색 화면" loading="lazy"></article>
+        <article class="showcase-card showcase-crayon"><div class="showcase-copy"><img src="/crayonnote/icon.png" alt="" width="56" height="56"><p class="showcase-kicker">A COLORFUL JOURNAL</p><h2>쓰고 그리고,<br>오늘을 간직해.</h2><p>일기와 사진, 생활계획을 나만의 색으로 기록하세요.</p><a href="/crayonnote/">크레용노트 알아보기</a></div><img class="showcase-screen" src="/crayonnote/shots/1_home.png" alt="크레용노트 홈 화면" loading="lazy"></article>
+        <article class="showcase-card showcase-notiseeker"><div class="showcase-copy"><img src="/assets/notiseeker-icon.png" alt="" width="56" height="56"><p class="showcase-kicker">NOTIFICATIONS, KEPT</p><h2>지워도 다시 보는<br>알림 보관함.</h2><p>읽음 표시 없이 편하게 확인하고, 필요한 알림을 다시 찾아보세요.</p><a href="/notiseeker/">노티시커 알아보기</a></div><img class="showcase-screen" src="/assets/notiseeker-screen.png?v=store-v2" alt="노티시커 알림 보관함 화면" loading="lazy"></article><article class="showcase-card showcase-gongsu"><div class="showcase-copy"><img src="/gongsu/icon.png" alt="" width="56" height="56"><p class="showcase-kicker">WORK DAYS, CLEARLY COUNTED</p><h2>일한 날을 기록하면,<br>이번 달 금액이 보여요.</h2><p>달력에 공수와 현장을 기록하고 월별 정산을 확인하세요.</p><a href="/gongsu/">공수계산수첩 알아보기</a></div><img class="showcase-screen" src="/gongsu/shots/1-calendar.png" alt="공수계산수첩 공수 기록 달력" loading="lazy"></article><article class="showcase-card showcase-paynote"><div class="showcase-copy"><img src="/paynote/icon.png" alt="" width="56" height="56"><p class="showcase-kicker">MONEY, MADE CLEAR</p><h2>급여부터 생활 계산까지,<br>필요한 숫자를 한곳에.</h2><p>실수령액과 생활에 필요한 계산을 간편하게 확인하세요.</p><a href="/paynote/">급여노트 알아보기</a></div><img class="showcase-screen" src="/paynote/shots/v1.2.0-home.png" alt="급여노트 홈 화면" loading="lazy"></article></div></div>
+      <div class="showcase-controls"><div class="showcase-pagination" aria-label="앱 슬라이드 선택"></div><div class="showcase-progress" aria-hidden="true"><span></span></div></div>
+    </section>
+    <p class="tech-lead">어제 나눈 대화가 오늘의 이해로 이어지도록.<br>ARNOA는 기업의 AI 서비스와 에이전트에 연결하는<br class="wide-only"> 기억 증강·회상·감정 엔진을 개발합니다.</p>
+    <div class="tech-links"><a class="tech-button" href="/research/">Arii 엔진 살펴보기</a><a href="mailto:bizarnoa@naver.com">이메일로 문의하기</a></div>
+    <figure class="architecture" aria-labelledby="architecture-title">
+      <figcaption id="architecture-title">기존 AI 서비스와 생성 모델 사이, Arii.</figcaption>
+      <div class="architecture-route">
+        <div class="endpoint"><svg viewBox="0 0 56 56" aria-hidden="true"><rect x="7" y="8" width="42" height="32" rx="7"/><path d="M18 48h20M28 40v8M17 20h22M17 28h14"/></svg><strong>기업의 AI 서비스</strong><span>챗봇 · 에이전트 · 업무 서비스</span></div>
+        <div class="connector" aria-hidden="true"><i></i></div>
+        <div class="engine-block"><span>MEMORY & EMOTION</span><strong>Arii</strong><p>기억·회상·감정 엔진</p><div class="engine-functions"><span>기억 감지</span><span>맥락 구성</span><span>응답 정합화</span></div></div>
+        <div class="connector" aria-hidden="true"><i></i></div>
+        <div class="endpoint"><svg viewBox="0 0 56 56" aria-hidden="true"><rect x="13" y="13" width="30" height="30" rx="7"/><rect x="22" y="22" width="12" height="12" rx="3"/><path d="M21 5v8M35 5v8M21 43v8M35 43v8M5 21h8M5 35h8M43 21h8M43 35h8"/></svg><strong>생성 모델</strong><span>전달받은 맥락으로 답변 생성</span></div>
+      </div>
+      <p class="architecture-note">Arii는 기업의 AI 서비스와 생성 모델 사이에서 기억·회상·감정 맥락을 연결합니다.</p>
+    </figure>
+  </header>
+
+  <section class="robot-chapter">
+    <div class="wrap robot-wrap">
+      <div class="robot-copy"><p class="tech-label">AI FOR ROBOTICS</p><h2>로봇이 만난 사람을<br>기억할 수 있도록.</h2><p>로봇의 AI와 Arii를 연결하면 대화의 경험과 선호를 다음 상호작용에 이어갑니다. Arii 이모션은 사용자의 감정에 동조하며 상황에 맞게 대응하도록 돕습니다.</p><div class="robot-recall-note"><span>ARII RECALL</span><strong>별도의 벡터 임베딩 DB 없이</strong><b>자체 회상 구조로 빠르고 정확하게</b><small>필요한 기억을 찾아 다음 응답의 맥락으로 전달합니다.</small></div><a class="robot-more" href="/research/">Arii 기억·감정 기술 살펴보기</a></div>
+      <figure class="robot-diagram" aria-label="사용자 감정과 경험을 기억하고, Arii 리콜과 이모션을 거쳐 공감하는 응답으로 이어지는 흐름">
+        <div class="robot-scene">
+          <div class="robot-human"><span class="human-orb">사람</span><small>대화와 경험</small></div>
+          <div class="scene-beam" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div class="robot-figure" aria-hidden="true"><div class="bot-antenna"></div><div class="bot-head"><span></span><span></span><i></i></div><div class="bot-body"><i></i><b></b></div></div>
+          <div class="robot-speech">“오늘은 조금 지쳐 보이네요.<br>천천히 해볼까요?”</div>
+          <div class="memory-orbit orbit-one">선호</div><div class="memory-orbit orbit-two">기억</div><div class="memory-orbit orbit-three emotion-orbit">이모션 · 감정 동조</div>
+          <div class="arii-core"><span>ARII</span><b>리콜<br>기억 회상</b><em>이모션 · 감정 동조</em></div>
+          <svg class="orbit-lines" viewBox="0 0 620 390" aria-hidden="true"><path d="M95 190 C140 55 310 35 410 105 S535 265 410 305 180 325 95 210"/><path d="M405 105 C475 122 505 160 522 188"/></svg>
+        </div>
+        <div class="robot-flow-caption"><span>사용자 감정</span><i>→</i><span>기억 회상 + 이모션</span><i>→</i><span>동조하는 응답</span></div>
+        <figcaption>Arii 리콜이 기억을 찾고 이모션이 사용자의 감정에 동조해 응답하는 경험</figcaption>
+      </figure>
     </div>
-    <span class="go" aria-hidden="true">&rsaquo;</span>
-  </a>
-  <a class="app" href="/crayonnote/">
-    <img src="/crayonnote/icon.png" alt="크레용노트 아이콘">
-    <div class="t">
-      <h2>크레용노트</h2>
-      <p>그림일기, 생활계획표, 메모 위젯, 사진 위젯</p>
+  </section>
+
+  <section class="tech-chapter tech-gray">
+    <div class="wrap">
+      <div class="chapter-heading"><p class="tech-label">MEMORY THAT WORKS</p><h2>기억이 쌓이면,<br>대화의 깊이가 달라집니다.</h2><p>무엇을 기억할지, 언제 떠올릴지, 어떻게 답할지.<br>Arii는 세 가지 판단을 하나의 흐름으로 연결합니다.</p></div>
+      <div class="capability-grid">
+        <article class="capability">
+          <div class="memory-illustration tech-illustration" role="img" aria-label="발화에서 시간, 대상, 상태를 추려 기억으로 구조화하는 예시">
+            <div class="source-note">“지난달 검토한 모듈은<br>실내 수신 문제로 보류했어.”</div>
+            <div class="thread-line"></div><div class="memory-tags"><span>지난달</span><span>모듈 검토</span><span>보류</span></div>
+            <div class="memory-record"><span class="record-dot"></span>사건과 이유를 함께 기억</div>
+          </div>
+          <p class="tech-label">MEMORY SENSING</p><h3>지나가는 말에서,<br>이어갈 기억을.</h3><p>경험과 선호, 계획을 감지하고 누구의 이야기인지 구분합니다. 원문 근거를 남기면서 압축 기억과 회상태그로 구조화합니다.</p>
+        </article>
+        <article class="capability">
+          <div class="recall-illustration tech-illustration" role="img" aria-label="여러 기억에서 현재 질문과 관련된 기억을 선별하는 예시"><div class="recall-query">“그때 왜 보류했지?”</div><div class="recall-stack"><div class="faded-record"></div><div class="selected-record"><span class="record-dot"></span><div><b>모듈 검토 · 보류 사유</b><small>실내 수신 문제</small></div><span class="selection-mark">✓</span></div><div class="faded-record"></div></div></div>
+          <p class="tech-label">CONTEXTUAL RECALL</p><h3>“그때 그 이야기”도,<br>맥락을 따라 회상.</h3><p>시간 단서와 대화의 흐름, 회상태그를 연결해 후보를 좁힙니다. 별도의 벡터 임베딩 DB를 필수로 두지 않는 회상 구조입니다.</p>
+        </article>
+        <article class="capability">
+          <div class="emotion-illustration tech-illustration" role="img" aria-label="현재 요청에 맞춰 답변의 길이와 표현을 조절하는 예시"><div class="emotion-request">“지금은 결론만 짧게 알려줘.”</div><div class="expression"><span>설명 길이</span><div><i style="width:28%"></i></div><b>간결하게</b></div><div class="expression"><span>표현 방식</span><div><i style="width:60%"></i></div><b>차분하게</b></div><div class="response-note">현재 요청 + 감정 신호 + 누적 성향</div></div>
+          <p class="tech-label">EMOTION & ADAPTATION</p><h3>같은 기억도,<br>지금의 나에게 맞게.</h3><p>현재 감정과 8차원 누적 성향을 구분해 해석합니다. 사용자의 지금 요청을 고려해 말투와 설명의 깊이를 조절합니다.</p>
+        </article>
+      </div>
+      <p class="example-caption">그림 속 대화와 응답 설정은 엔진의 역할을 설명하는 가상 예시입니다.</p>
     </div>
-    <span class="go" aria-hidden="true">&rsaquo;</span>
-  </a>
-  <a class="app" href="/gongsu/">
-    <img src="/gongsu/icon.png" alt="공수계산수첩 아이콘">
-    <div class="t">
-      <h2>공수계산수첩</h2>
-      <p>일용직 공수 달력, 받을 돈 자동 계산</p>
+  </section>
+
+  <section class="tech-chapter">
+    <div class="wrap correction-layout">
+      <div class="chapter-copy"><p class="tech-label">CORRECTION & ALIGNMENT</p><h2>기억할 줄 아는 AI는,<br>고쳐 기억할 줄도<br>알아야 하니까.</h2><p>오래된 기억이 새로운 사실을 덮어쓰지 않도록.<br>Arii는 사용자가 바로잡은 내용을 우선하는 정정 레이어를 둡니다. 회상한 근거와 최종 응답을 대조해 과거의 오류가 다시 이어지는 일을 줄이도록 설계합니다.</p><a href="/research/#correction">정정된 기억이 반영되는 과정</a></div>
+      <figure class="correction-visual"><figcaption>변경된 기준이 다음 대화로 이어지는 과정</figcaption><div class="past-memory"><span>이전 기억</span><p>설명은 자세한 편을 선호함</p></div><div class="correction-message">“업무 이야기할 때는<br>결론부터 짧게 말해줘.”</div><div class="updated-memory"><span>정정 반영</span><p>업무 대화 → 결론부터, 간결하게</p><small>적용 범위와 바뀐 선호를 함께 반영</small></div><p class="example-caption">설명을 위한 가상 사례</p></figure>
     </div>
-    <span class="go" aria-hidden="true">&rsaquo;</span>
-  </a>
-  <a class="app" href="/scheduled-recorder/">
-    <img src="/scheduled-recorder/icon.png" alt="예약 녹음 아이콘">
-    <div class="t">
-      <h2>예약 녹음</h2>
-      <p>정해진 시간에 자동으로 녹음, 앱 잠금</p>
+  </section>
+
+
+  <section class="tech-chapter applications">
+    <div class="wrap">
+      <div class="chapter-heading"><p class="tech-label">POSSIBILITIES</p><h2>기억이 필요한 곳에,<br>Arii의 가능성이 있습니다.</h2><p>다시 만난 게임 속 인물부터, 매일 마주하는 생활 속 AI까지.<br>과거의 경험과 지금의 감정을 연결하면 AI의 쓰임도 넓어집니다.</p></div>
+      <div class="application-grid"><article class="application"><div class="scenario-visual npc-scene"><div class="pixel-sun"></div><img src="/assets/npc-herbalist.png" alt="청록색 망토를 입은 도트풍 마을 약초상 캐릭터" loading="lazy" width="1024" height="1536"><div class="npc-dialog"><span>마을의 약초상</span><p>다시 왔구나!<br>지난번 네가 구해준 약초로<br>마을 사람들이 나았어.</p><small>이전 만남이 다음 대화로</small></div></div><div class="application-copy"><p class="tech-label">GAME NPC</p><h3>플레이어와의 만남이 다음 이야기로.</h3><p>이전 선택과 관계, 사건의 결과를 기억하면 다시 만난 NPC의 대화에도 맥락이 생깁니다. 감정 반향을 캐릭터의 표현에 연결하는 응용을 구상할 수 있습니다.</p></div></article><article class="application"><div class="scenario-visual personal-scene"><div class="demo-phone"><div class="demo-status"><b>9:41</b><span>● ▰</span></div><div class="demo-chat-head"><span class="demo-avatar">a</span><div><b>나의 AI</b><small>오늘도, 이어지는 대화</small></div></div><div class="demo-chat"><p class="user-bubble">주말에 어디 갈까?</p><p class="ai-bubble">요즘은 조용한 곳이 좋다고 하셨죠.<br>이번엔 숲길 산책은 어떠세요?</p><div class="walk-preview"><span>🌿</span><div><b>잠깐, 쉬어가는 시간</b><small>취향을 이어가는 제안</small></div></div></div><div class="demo-input">이야기를 이어가세요<span>＋</span></div></div><span class="scene-tag">취향을 기억하는 대화</span></div><div class="application-copy"><p class="tech-label">PERSONAL AI</p><h3>바뀐 취향까지 이어지는 대화.</h3><p>취향과 경험, 최근의 정정을 함께 살펴 다음 대화의 맥락으로 활용합니다. 평소의 성향과 지금의 기분을 구분하면 같은 추천도 상황에 맞게 표현할 수 있습니다.</p></div></article><article class="application"><div class="scenario-visual commerce-scene"><div class="shop-window"><div class="window-top"><i></i><i></i><i></i><span>온라인 스토어</span></div><div class="shop-product"><div class="product-shirt"><span></span></div><div><small>EVERYDAY COLLECTION</small><b>나에게 맞는 선택</b><div class="swatches"><i></i><i></i><i></i></div></div></div><div class="shop-chat"><div class="shop-chat-title"><span>✦</span>쇼핑 도우미</div><p>지난번엔 넉넉한 핏을 찾으셨죠.<br>이번에도 같은 기준으로 살펴볼까요?</p><div class="shop-answer">좋아요, 색상은 바꿔볼게요</div></div></div><span class="scene-tag">쇼핑몰 상담 · 키오스크</span></div><div class="application-copy"><p class="tech-label">SHOPPING & CUSTOMER EXPERIENCE</p><h3>반복 설명을 줄이는 고객 경험.</h3><p>쇼핑몰 챗봇부터 매장 키오스크까지. 동의받은 선호와 이전 상담 맥락을 연결해 선택을 돕고, 바뀐 요청이나 불편을 나타내는 신호를 안내 방식에 반영할 수 있습니다.</p></div></article><article class="application"><div class="scenario-visual work-scene"><div class="work-window"><div class="window-top"><i></i><i></i><i></i><span>PROJECT WORKSPACE</span></div><div class="work-body"><div class="work-sidebar"><span class="work-square">W</span><i></i><i></i><i></i></div><div class="work-content"><small>의사결정 기록</small><h4>신규 모듈 검토</h4><div class="decision-item"><span class="decision-dot"></span><div><b>검토 보류</b><small>납기 조건 재확인 필요</small></div></div><div class="work-question">지난번에 왜 보류했죠?</div><div class="work-reply"><b>✦ 기록을 바탕으로</b><p>납기가 출시 일정과 맞지 않았습니다. 이후 일정 변경 여부는 별도 확인이 필요합니다.</p><small>근거: 이전 검토 기록</small></div></div></div></div></div><div class="application-copy"><p class="tech-label">WORK & KNOWLEDGE</p><h3>결정뿐 아니라, 그 이유까지.</h3><p>회의에서 정한 조건과 보류 사유, 이후 바뀐 기준을 함께 회상합니다. 이전 결정을 현재 상태로 오인하지 않도록 업무 맥락의 연속성을 지원하는 응용입니다.</p></div></article></div>
+      <p class="example-caption">Arii 엔진의 적용 가능성을 설명하는 가상 시나리오입니다. 실제 도입 실적을 의미하지 않으며, 서비스별 데이터·권한·연동 설계가 필요합니다.</p>
     </div>
-    <span class="go" aria-hidden="true">&rsaquo;</span>
-  </a>
-  <a class="app" href="/notiseeker/">
-    <img src="/notiseeker/icon.png" alt="노티시커 아이콘">
-    <div class="t">
-      <h2>노티시커</h2>
-      <p>지워도 다시 찾는 알림 보관함, 위젯, 앱 잠금</p>
+  </section>
+
+  <section class="tech-chapter enterprise-band">
+    <div class="wrap">
+      <div class="chapter-heading"><p class="tech-label">BUILT TO CONNECT</p><h2>서비스는 그대로.<br>기억의 깊이는 새롭게.</h2><p>기업의 서비스와 생성 모델 사이에 기억 운영 계층을 더합니다.<br>기억의 기준과 보관, 모델의 역할을 구분하는 설계입니다.</p></div>
+      <div class="enterprise-grid">
+        <article><span class="enterprise-symbol" aria-hidden="true">ARII</span><h3>기존 서비스와 함께하는 구조</h3><p>챗봇·업무 에이전트·교육 서비스가 현재 질문에 필요한 사용자 맥락을 활용할 수 있도록 기억과 감정 기능을 연결합니다.</p></article>
+        <article><svg class="enterprise-symbol" viewBox="0 0 60 44" aria-hidden="true"><path d="M10 11c0-10 40-10 40 0s-40 10-40 0v22c0 10 40 10 40 0V11M10 22c0 10 40 10 40 0"/></svg><h3>고객이 관리하는 기준 기억</h3><p>원문과 장기 기억은 고객 환경에 보관하고, 처리에 필요한 맥락을 엔진 API에 전달합니다. 전송 범위와 보존 정책은 실제 연동 구성에 따릅니다.</p></article>
+        <article><svg class="enterprise-symbol" viewBox="0 0 60 44" aria-hidden="true"><rect x="3" y="3" width="15" height="14" rx="3"/><rect x="3" y="27" width="15" height="14" rx="3"/><rect x="42" y="15" width="15" height="14" rx="3"/><path d="M18 10h10v24H18M28 22h14"/></svg><h3>모델과 분리한 기억의 기준</h3><p>기억·정정·성향의 기준을 엔진 계층에 둡니다. 모델을 전환할 때도 이 구조를 유지하고, 회귀 평가로 응답의 일관성을 확인합니다.</p></article>
+      </div>
+      <div class="efficiency-note"><strong>필요한 기억을 선별하는 것이, 효율의 시작입니다.</strong><p>전체 이력을 매번 전달하는 대신 관련 맥락을 구조화합니다. 경량 모델과 다층 판단 레이어를 결합해 호출량과 입력 토큰을 관리하는 접근입니다.</p></div>
+      <div class="tech-links"><a class="tech-button" href="mailto:bizarnoa@naver.com">이메일로 문의하기</a><a href="/research/">기술 소개 자세히 보기</a></div>
     </div>
-    <span class="go" aria-hidden="true">&rsaquo;</span>
-  </a>
-  <a class="app" href="/ggujung/">
-    <img src="/ggujung/icon.png" alt="꾸중 아이콘">
-    <div class="t">
-      <h2>꾸중</h2>
-      <p>휴대폰을 오래 쓰면 캐릭터가 꾸중, 꾸중 알람</p>
+  </section>
+
+  <section class="apps-at-bottom wrap" id="apps">
+    <div class="chapter-heading"><p class="tech-label">ARNOA APPS</p><h2>기술은, 일상에서 만납니다.</h2><p>생활을 기록하는 도구부터 나를 기억하는 AI까지.<br>ARNOA가 직접 만드는 앱을 만나보세요.</p></div>
+    <div class="panels">
+      <section class="panel"><p class="eyebrow">EVERYDAY APPS</p><h2>일상의 순간마다,<br>함께하는 앱.</h2><p>계산하고, 기록하고, 놓치지 않도록.<br>하루에 필요한 도구들을 한곳에서 만나보세요.</p><a href="/apps/">앱 둘러보기</a><div class="home-app-list"><a class="home-app-item" href="/paynote/"><img src="/paynote/icon.png" alt="" width="58" height="58" loading="lazy"><span><b>급여노트</b><small>급여와 생활에 필요한 계산을 한곳에서.</small></span></a><a class="home-app-item" href="/scheduled-recorder/"><img src="/scheduled-recorder/icon.png" alt="" width="58" height="58" loading="lazy"><span><b>예약 녹음</b><small>정해 둔 시간에 자동으로 녹음합니다.</small></span></a><a class="home-app-item" href="/crayonnote/"><img src="/crayonnote/icon.png" alt="" width="58" height="58" loading="lazy"><span><b>크레용노트</b><small>사진과 일기, 메모를 손으로 쓰듯 기록합니다.</small></span></a><a class="home-app-item" href="/gongsu/"><img src="/gongsu/icon.png" alt="" width="58" height="58" loading="lazy"><span><b>공수계산수첩</b><small>근무 날짜와 이번 달 받을 금액을 기록합니다.</small></span></a><a class="home-app-item" href="/notiseeker/"><img src="/assets/notiseeker-icon.png" alt="" width="58" height="58" loading="lazy"><span><b>노티시커</b><small>지워도 다시 보는 알림 보관함.</small></span></a><a class="home-app-item" href="/apps/#ggujung"><img src="/assets/ggujung.png" alt="" width="58" height="58" loading="lazy"><span><b>꾸중</b><small>앱 사용 습관을 돌아보도록 돕는 알림.</small></span></a></div></section>
+<section class="panel dark"><p class="eyebrow">AI & ARII</p><h2>사람과 함께 성장하는 AI.<br>챗 아리에서 경험해 보세요.</h2><p>Arii의 기억과 감정 기능을<br>대화로 경험할 수 있는 앱입니다.</p><div class="home-ai-growth" aria-label="사용자의 감정과 경험을 기억하고 회상해 아리의 응답 성향을 형성하는 과정"><div><b>사용자의 감정</b><small>대화 속 마음과 경험</small></div><i aria-hidden="true">→</i><div><b>기억하고 회상</b><small>반복되는 선호와 관계의 맥락</small></div><i aria-hidden="true">→</i><div class="growth-end"><b>함께 성장하는 아리</b><small>사용자와 쌓아가는 고유한 응답 성향</small></div></div><div class="home-ai-list"><a class="home-ai-item" href="/chat-arii/"><img src="/assets/chat-arii.png" alt="" width="76" height="76" loading="lazy"><span><b>챗 아리</b><small>기억과 감정으로 대화를 이어가는 AI.</small></span></a></div><div class="tech-links"><a class="tech-button" href="/research/">Arii 기술 살펴보기</a><a class="tech-button" href="https://play.google.com/store/apps/details?id=com.arnoa.arii0&hl=ko" target="_blank" rel="noopener">Google Play에서 보기</a></div></section>
     </div>
-    <span class="go" aria-hidden="true">&rsaquo;</span>
-  </a>
-</main>
-<footer>&copy; ARNOA &middot; 문의: <a class="mail" href="mailto:ggongary18@naver.com">ggongary18@naver.com</a></footer>
-</body>
-</html>
+  </section>
+</main><footer class="footer"><div class="wrap"><span>© ARNOA</span><nav><a href="/support/">Support</a><a href="/privacy/">Privacy Policy</a><a href="mailto:bizarnoa@naver.com">제휴 문의</a></nav></div></footer><script>
+(()=>{const track=document.querySelector('.showcase-track'),cards=[...document.querySelectorAll('.showcase-card')],dots=document.querySelector('.showcase-pagination'),toggle=document.querySelector('[data-slide-toggle]'),progress=document.querySelector('.showcase-progress span'),prev=document.querySelector('[data-slide-prev]'),next=document.querySelector('[data-slide-next]');if(!track||!cards.length||!dots||!toggle)return;let index=0,paused=matchMedia('(prefers-reduced-motion: reduce)').matches,hovered=false,focused=false,timer;cards.forEach((card,i)=>{const dot=document.createElement('button');dot.type='button';dot.setAttribute('aria-label',`${i+1}번째 앱 보기`);dot.addEventListener('click',()=>go(i));dots.append(dot)});const buttons=[...dots.children];function render(){buttons.forEach((b,n)=>b.setAttribute('aria-current',String(n===index)));toggle.textContent=paused?'자동 재생':'일시정지';toggle.setAttribute('aria-pressed',String(paused));if(progress){progress.style.transition='none';progress.style.transform='scaleX(0)';if(!paused)requestAnimationFrame(()=>{progress.style.transition='transform 6s linear';progress.style.transform='scaleX(1)'})}}function go(i){index=(i+cards.length)%cards.length;track.scrollTo({left:index*track.clientWidth,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});render();schedule()}function sync(){index=Math.max(0,Math.min(cards.length-1,Math.round(track.scrollLeft/track.clientWidth)));render()}function schedule(){clearTimeout(timer);if(paused||hovered||focused||document.hidden)return;timer=setTimeout(()=>go(index+1),6000)}track.addEventListener('scroll',()=>requestAnimationFrame(sync),{passive:true});toggle.addEventListener('click',()=>{paused=!paused;render();schedule()});prev?.addEventListener('click',()=>go(index-1));next?.addEventListener('click',()=>go(index+1));const root=document.querySelector('.app-showcase');root.addEventListener('mouseenter',()=>{hovered=true;schedule()});root.addEventListener('mouseleave',()=>{hovered=false;schedule()});root.addEventListener('focusin',()=>{focused=true;schedule()});root.addEventListener('focusout',e=>{if(!root.contains(e.relatedTarget)){focused=false;schedule()}});document.addEventListener('visibilitychange',schedule);window.addEventListener('resize',()=>{track.scrollTo({left:index*track.clientWidth,behavior:'auto'});render()});render();schedule()})();
+</script></body></html>
